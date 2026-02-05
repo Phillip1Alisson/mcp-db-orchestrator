@@ -1,0 +1,26 @@
+# Dependências
+node_modules/
+
+# Variáveis de ambiente e configuração sensível
+.env
+registry.yaml
+
+# Documentação interna (pode conter dados específicos do projeto)
+docs/
+
+# Logs e arquivos de sistema
+*.log
+.DS_Store
+
+# Build e cobertura
+coverage/
+.nyc_output/
+dist/
+build/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+*~

@@ -1,0 +1,29 @@
+# Exemplo de configuração - copie para registry.yaml e ajuste conforme seu ambiente
+# NUNCA commite o registry.yaml real (contém hosts/credenciais)
+
+projects:
+  example_erp:
+    description: ERP de Exemplo
+    environments:
+      externo_prod:
+        connections:
+          mysql_main:
+            driver: mysql
+            host: prod.example.com
+            port: 3306
+            user: app_user
+            password: env:EXAMPLE_MYSQL_PASS
+          postgres_bi:
+            driver: postgres
+            host: prod.example.com
+            port: 5432
+            user: bi_user
+            password: env:EXAMPLE_PG_PASS
+      externo_dev:
+        connections:
+          mysql_main:
+            driver: mysql
+            host: dev.example.com
+            port: 3306
+            user: dev_user
+            password: env:EXAMPLE_MYSQL_PASS_DEV
